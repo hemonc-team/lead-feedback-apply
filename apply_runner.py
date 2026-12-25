@@ -67,6 +67,11 @@ def post_chat(text: str) -> None:
 
 
 def main() -> int:
+    if os.environ.get("LEAD_FEEDBACK_LEGACY") != "1":
+        print(json.dumps({"mode": "retired", "applied": 0, "canon_changed": False,
+                          "note": "правила из чата читает lead-analysis-skill/learned_rules.py; "
+                                  "файлы не менять, в чат не писать, коммит не делать"}, ensure_ascii=False))
+        return 0
     dry = _mode() != "live"
     applied = RUN / "applied.log"
     rejected = RUN / "rejected.log"
