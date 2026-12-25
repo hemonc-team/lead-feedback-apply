@@ -1,5 +1,10 @@
 # lead-feedback-apply
 
+> **Выведен из работы 25.12.2026.** Утверждённые правила теперь читает из чата сам разбор лидов:
+> [`lead-analysis-skill/learned_rules.py`](https://github.com/hemonc-team/lead-analysis-skill/blob/main/learned_rules.py).
+> `apply_runner.py` завершается без изменений. Причина: правила оставались в черновых PR,
+> а `fetch.py` обрывал их текст на вложенной кавычке. Свод `references/rules.md` — архив.
+
 Утреннее дообучение свода правил анализа лидов: утверждённые «❌ Не согласен»
 из `chat31598` попадают в `references/rules.md` **до** прогона `lead-analysis-skill`.
 
